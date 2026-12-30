@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hizmetlerimiz | Uluç Beauty Bar</title>
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .sayfa-kapsayici {
+      max-width: 1150px;
+      width: 92%;
+      margin: 30px auto;
+    }
+
+    .kart-izgara {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+      margin-top: 25px;
+    }
+
+    .hizmet-karti {
+      background: #ffffff;
+      padding: 18px;
+      border-radius: 16px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+      text-align: center;
+    }
+
+    .hizmet-karti img {
+      width: 100%;
+      aspect-ratio: 1 / 1;
+      object-fit: cover;
+      border-radius: 12px;
+      margin-bottom: 14px;
+      display: block;
+    }
+
+    .hizmet-karti h2 {
+      font-size: 1.25rem;
+      margin: 10px 0 8px;
+      color: #4a3b3c;
+    }
+
+    .hizmet-karti p {
+      font-size: 0.95rem;
+      line-height: 1.5;
+      color: #665859;
+    }
+
+    .tema-btn {
+      background: #f5ebe8;
+      border: 1.5px solid #b5838d;
+      color: #4a3b3c;
+      padding: 6px 14px;
+      border-radius: 20px;
+      cursor: pointer;
+      font-size: 0.9rem;
+      margin-left: 15px;
+    }
+
+    /* Koyu Tema */
+    body.koyu-tema {
+      background-color: #1e1a1b !important;
+      color: #f3e9e7 !important;
+    }
+
+    body.koyu-tema header,
+    body.koyu-tema footer {
+      background-color: #2a2325 !important;
+      color: #f3e9e7 !important;
+    }
+
+    body.koyu-tema nav a {
+      color: #f3e9e7 !important;
+    }
+
+    body.koyu-tema .hizmet-karti {
+      background-color: #2d2527 !important;
+      color: #f3e9e7 !important;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+    }
+
+    body.koyu-tema .hizmet-karti h2,
+    body.koyu-tema .hizmet-karti p,
+    body.koyu-tema .page-header h1,
+    body.koyu-tema .page-header h2,
+    body.koyu-tema .page-header p {
+      color: #f3e9e7 !important;
+    }
+
+    body.koyu-tema .tema-btn {
+      background: #3d3336;
+      color: #f3e9e7;
+      border-color: #f3e9e7;
+    }
+
+    @media (max-width: 768px) {
+      .kart-izgara {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo">Uluç Beauty Bar</div>
+    <nav>
+      <a href="index.html">Ana Sayfa</a>
+      <a href="hizmetler.html" class="active">Hizmetlerimiz</a>
+      <a href="hakkimizda.html">Hakkımızda</a>
+      <a href="iletisim.html">İletişim</a>
+      <button id="temaBtn" class="tema-btn" onclick="temaDegistir()">🌙 Koyu Tema</button>
+    </nav>
+  </header>
+
+  <div class="sayfa-kapsayici">
+    <section class="page-header" style="text-align: center; padding: 30px 20px;">
+      <h1>Hizmetlerimiz</h1>
+      <p>Elleriniz ve ayaklarınız için özenle hazırladığımız bakım ve tasarım uygulamaları.</p>
+    </section>
+
+    <section class="kart-izgara">
+      <div class="hizmet-karti">
+        <img src="fotograflar/kirmizi.jpg" alt="Kırmızı Çiçekli Nail Art">
+        <h2>Kalıcı Oje & Nail Art</h2>
+        <p>Haftalarca bozulmayan, parlak ve özel çiçek detaylı tasarımlar. (Süre: ~60 dk)</p>
+      </div>
+
+      <div class="hizmet-karti">
+        <img src="fotograflar/lacivert.jpg" alt="Lacivert Yıldızlı Protez Tırnak">
+        <h2>Protez Tırnak (Jel)</h2>
+        <p>İstediğiniz uzunluk ve formda, doğal görünümlü ve sağlam tırnak tasarımı. (Süre: ~90 dk)</p>
+      </div>
+
+      <div class="hizmet-karti">
+        <img src="fotograflar/cicekli.jpg" alt="Mavi Puantiyeli Tırnak Tasarımı">
+        <h2>Özel Tasarım & 3D Çiçek</h2>
+        <p>Puantiyeli french ve 3D çiçek kabartmalı, kişiye özel tırnak sanatı. (Süre: Modele göre)</p>
+      </div>
+    </section>
+
+    <section class="page-header" style="text-align: center; margin-top: 50px; padding: 20px;">
+      <h2>Müşteri Memnuniyeti</h2>
+      <p>Misafirlerimizin Uluç Beauty Bar deneyimleri.</p>
+    </section>
+
+    <section class="kart-izgara">
+      <div class="hizmet-karti">
+        <p style="font-style: italic;">"Hem ortam çok temiz ve sıcaktı hem de tırnaklarım tam hayal ettiğim gibi oldu. Haftalardır hiç bozulmadı."</p>
+        <p><strong>— Elif K.</strong></p>
+        <p style="color: #d4a373; font-size: 1.1rem;">★★★★★</p>
+      </div>
+
+      <div class="hizmet-karti">
+        <p style="font-style: italic;">"Nail art detayları gerçekten harika! İlgi ve alakanız için çok teşekkür ederim, artık tek adresim burası."</p>
+        <p><strong>— Zeynep A.</strong></p>
+        <p style="color: #d4a373; font-size: 1.1rem;">★★★★★</p>
+      </div>
+
+      <div class="hizmet-karti">
+        <p style="font-style: italic;">"Hijyene bu kadar önem verilmesi beni çok mutlu etti. Çiçekli tasarımımı herkes çok beğendi."</p>
+        <p><strong>— Selin Y.</strong></p>
+        <p style="color: #d4a373; font-size: 1.1rem;">★★★★★</p>
+      </div>
+    </section>
+  </div>
+
+  <footer>
+    <p>&copy; 2026 Uluç Beauty Bar. Tüm hakları saklıdır.</p>
+  </footer>
+
+  <script>
+    function temaDegistir() {
+      document.body.classList.toggle("koyu-tema");
+      var btn = document.getElementById("temaBtn");
+      if (document.body.classList.contains("koyu-tema")) {
+        btn.innerHTML = "☀️ Açık Tema";
+      } else {
+        btn.innerHTML = "🌙 Koyu Tema";
+      }
+    }
+  </script>
+
+</body>
+</html>
+
